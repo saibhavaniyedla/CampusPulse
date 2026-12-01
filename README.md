@@ -52,3 +52,4 @@ Frontend: http://localhost:5173
 - This is a development case-study project. Before deployment, configure a strong secret, HTTPS, secure token storage, backups, rate limiting, and production-grade logging.
 - Existing browser localStorage data is not automatically migrated to MongoDB.
 - Run and test on your machine; this package has not been verified against your local Docker setup.
+
